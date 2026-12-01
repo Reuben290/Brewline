@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brewline — Coffee & Kitchen, Osu, Accra</title>
+  <meta name="description" content="Brewline is a neighbourhood coffee bar in Osu, Accra. Single-origin coffee, slow mornings, and a table waiting for you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a href="#top" class="logo" aria-label="Brewline home">Brewline<span>.</span></a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Main">
+        <a href="#menu">Menu</a>
+        <a href="#story">Our story</a>
+        <a href="#gallery">The room</a>
+        <a href="#visit">Visit</a>
+        <a href="#book" class="btn btn--small btn--dark nav__cta">Book a table</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__copy">
+        <p class="eyebrow">Osu, Accra &mdash; since 2019</p>
+        <h1 class="hero__title">Slow coffee<br>for fast <em>cities.</em></h1>
+        <p class="hero__lede">A small coffee bar on Oxford Street pouring Ghanaian and East African beans, roasted in small batches every Monday. Come for a cortado, stay for the afternoon.</p>
+        <div class="hero__actions">
+          <a href="#book" class="btn btn--accent">Book a table</a>
+          <a href="#menu" class="btn btn--ghost">See the menu &rarr;</a>
+        </div>
+        <dl class="hero__facts">
+          <div><dt>Open today</dt><dd id="todayHours">7:00 &ndash; 20:00</dd></div>
+          <div><dt>Roasted</dt><dd>Every Monday</dd></div>
+          <div><dt>Seats</dt><dd>34 inside, 12 out</dd></div>
+        </dl>
+      </div>
+      <div class="hero__media">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="A cup of black coffee on a wooden table">
+        <div class="hero__stamp" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><defs><path id="circle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#circle">roasted in accra &bull; poured with care &bull; </textPath></text></svg>
+          <span>&#9679;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Espresso</span><span>&#10022;</span><span>Pour-over</span><span>&#10022;</span><span>Cold brew</span><span>&#10022;</span><span>Hibiscus tonic</span><span>&#10022;</span><span>Fresh pastries</span><span>&#10022;</span><span>Free Wi-Fi</span><span>&#10022;</span>
+        <span>Espresso</span><span>&#10022;</span><span>Pour-over</span><span>&#10022;</span><span>Cold brew</span><span>&#10022;</span><span>Hibiscus tonic</span><span>&#10022;</span><span>Fresh pastries</span><span>&#10022;</span><span>Free Wi-Fi</span><span>&#10022;</span>
+      </div>
+    </div>
+
+    <!-- MENU -->
+    <section class="section menu" id="menu">
+      <div class="section__head">
+        <p class="eyebrow">01 &mdash; The menu</p>
+        <h2 class="section__title">Short list.<br>Done properly.</h2>
+        <p class="section__intro">We keep the menu small so every cup gets attention. Oat, almond and coconut milk at no extra charge.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab is-active" role="tab" aria-selected="true" data-filter="coffee">Coffee</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="cold">Cold drinks</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="food">Kitchen</button>
+      </div>
+
+      <div class="menu__grid">
+        <article class="card" data-cat="coffee">
+          <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=700&q=75" alt="Espresso shot in a small cup" loading="lazy">
+          <div class="card__body">
+            <div class="card__row"><h3>Espresso</h3><span class="price">GH&#8373; 28</span></div>
+            <p>Double shot of our house blend. Dark chocolate, plum, a little citrus.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="coffee">
+          <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=700&q=75" alt="Cortado with latte art" loading="lazy">
+          <div class="card__body">
+            <div class="card__row"><h3>Cortado</h3><span class="price">GH&#8373; 35</span></div>
+            <p>Equal parts espresso and silky milk. The one the baristas drink.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="coffee">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=700&q=75" alt="Flat white in a ceramic cup" loading="lazy">
+          <div class="card__body">
+            <div class="card__row"><h3>Flat white</h3><span class="price">GH&#8373; 40</span></div>
+            <p>Velvety, strong, not too big. Ask for it with oat milk.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="coffee">
+          <img src="https://images.unsplash.com/photo-1495774856032-8b90bbb32b32?auto=format&fit=crop&w=700&q=75" alt="Pour-over coffee being brewed" loading="lazy">
+          <div class="card__body">
+            <div class="card__row"><h3>V60 pour-over</h3><span class="price">GH&#8373; 45</span></div>
+            <p>Rotating single origin. This week: Ethiopia Guji, washed.</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cold" hidden>
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=75" alt="Iced latte in a tall glass" loading="lazy">
+          <div class="card__body">
+            <div class="card__row"><h3>Iced latte</h3><span class="price">GH&#8373; 42</span></div>
+            <p>Double espresso over ice and cold milk. Add vanilla for GH&#8373; 5.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="cold" hidden>
+          <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=75" alt="Cold brew coffee with ice" loading="lazy">
+          <div class="card__body">
+            <div class="card__row"><h3>18-hour cold brew</h3><span class="price">GH&#8373; 38</span></div>
+            <p>Steeped overnight. Smooth, low-acid, dangerously easy to drink.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="cold" hidden>
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=75" alt="Red iced drink with fruit" loading="lazy">
+          <div class="card__body">
+            <div class="card__row"><h3>Sobolo tonic</h3><span class="price">GH&#8373; 32</span></div>
+            <p>Our hibiscus cordial, ginger, tonic water and a shot of espresso if you dare.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="cold" hidden>
+          <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=700&q=75" alt="Matcha latte with ice" loading="lazy">
+          <div class="card__body">
+            <div class="card__row"><h3>Iced matcha</h3><span class="price">GH&#8373; 45</span></div>
+            <p>Ceremonial-grade matcha whisked to order, over milk and ice.</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" hidden>
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=75" alt="Croissants on a tray" loading="lazy">
+          <div class="card__body">
+            <div class="card__row"><h3>Butter croissant</h3><span class="price">GH&#8373; 30</span></div>
+            <p>Baked in-house each morning. Usually gone by eleven.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="food" hidden>
+          <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=75" alt="Avocado toast with egg" loading="lazy">
+          <div class="card__body">
+            <div class="card__row"><h3>Avo &amp; egg toast</h3><span class="price">GH&#8373; 65</span></div>
+            <p>Sourdough, smashed avocado, soft egg, shito oil on the side.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="food" hidden>
+          <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=700&q=75" alt="Stack of pancakes with fruit" loading="lazy">
+          <div class="card__body">
+            <div class="card__row"><h3>Plantain pancakes</h3><span class="price">GH&#8373; 58</span></div>
+            <p>Ripe plantain batter, honey butter, toasted groundnuts.</p>
+          </div>
+        </article>
+        <article class="card" data-cat="food" hidden>
+          <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=75" alt="Chocolate brownies" loading="lazy">
+          <div class="card__body">
+            <div class="card__row"><h3>Cocoa brownie</h3><span class="price">GH&#8373; 25</span></div>
+            <p>Made with Ghanaian cocoa. Fudgy middle, crackly top.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="story" id="story">
+      <div class="story__media">
+        <img src="https://images.unsplash.com/photo-1442975631115-c4f7b05b8a2c?auto=format&fit=crop&w=1000&q=80" alt="Barista preparing coffee behind the counter" loading="lazy">
+      </div>
+      <div class="story__copy">
+        <p class="eyebrow eyebrow--light">02 &mdash; Our story</p>
+        <h2 class="section__title">It started with<br>one <em>borrowed</em> grinder.</h2>
+        <p>Brewline began as a weekend stall at the Osu night market &mdash; a folding table, a hand grinder we borrowed from a friend, and far too many paper cups. People kept coming back, so we kept showing up.</p>
+        <p>In 2019 we found a narrow shopfront on Oxford Street and built the counter ourselves. Today we work directly with farmers in the Volta Region and Ethiopia, roast every Monday, and still know most of our regulars by their order.</p>
+        <ul class="stats">
+          <li><strong>6</strong><span>years pouring</span></li>
+          <li><strong>3</strong><span>partner farms</span></li>
+          <li><strong>140k</strong><span>cups served</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+      <div class="section__head section__head--row">
+        <div>
+          <p class="eyebrow">03 &mdash; The room</p>
+          <h2 class="section__title">A place to slow down.</h2>
+        </div>
+        <p class="section__intro">Big windows, long tables, plants that are somehow still alive. Bring a laptop or bring a friend.</p>
+      </div>
+      <div class="gallery__grid">
+        <figure class="g1"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1100&q=75" alt="Bright cafe interior with tables" loading="lazy"></figure>
+        <figure class="g2"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=75" alt="Coffee being poured into a cup" loading="lazy"></figure>
+        <figure class="g3"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=700&q=75" alt="Roasted coffee beans" loading="lazy"></figure>
+        <figure class="g4"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&q=75" alt="Cafe seating area" loading="lazy"></figure>
+        <figure class="g5"><img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1100&q=75" alt="People working in a cafe" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section class="section visit" id="visit">
+      <div class="visit__info">
+        <p class="eyebrow">04 &mdash; Visit us</p>
+        <h2 class="section__title">Find the<br>green door.</h2>
+        <address>
+          14 Oxford Street, Osu<br>
+          Accra, Ghana<br>
+          <a href="tel:+233302000000">+233 30 200 0000</a><br>
+          <a href="mailto:hello@brewline.cafe">hello@brewline.cafe</a>
+        </address>
+
+        <table class="hours" aria-label="Opening hours">
+          <tbody>
+            <tr data-day="1"><th>Monday</th><td>7:00 &ndash; 20:00</td></tr>
+            <tr data-day="2"><th>Tuesday</th><td>7:00 &ndash; 20:00</td></tr>
+            <tr data-day="3"><th>Wednesday</th><td>7:00 &ndash; 20:00</td></tr>
+            <tr data-day="4"><th>Thursday</th><td>7:00 &ndash; 20:00</td></tr>
+            <tr data-day="5"><th>Friday</th><td>7:00 &ndash; 22:00</td></tr>
+            <tr data-day="6"><th>Saturday</th><td>8:00 &ndash; 22:00</td></tr>
+            <tr data-day="0"><th>Sunday</th><td>9:00 &ndash; 18:00</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="visit__map">
+        <iframe title="Map showing Brewline in Osu, Accra" loading="lazy"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-0.1880%2C5.5520%2C-0.1760%2C5.5600&amp;layer=mapnik&amp;marker=5.5560%2C-0.1820"></iframe>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="book" id="book">
+      <div class="book__copy">
+        <p class="eyebrow eyebrow--light">05 &mdash; Reservations</p>
+        <h2 class="section__title">Save me<br>a <em>seat.</em></h2>
+        <p>Walk-ins are always welcome. For groups of four or more, or the window table on a Saturday, book ahead and we&rsquo;ll have it ready.</p>
+        <p class="book__note">We confirm every booking by phone within two hours.</p>
+      </div>
+
+      <form class="form" id="bookingForm" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required minlength="2">
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="024 000 0000" required>
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="field field--half">
+          <label for="date">Date</label>
+          <input id="date" name="date" type="date" required>
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="field field--half">
+          <label for="time">Time</label>
+          <select id="time" name="time" required>
+            <option value="">Choose&hellip;</option>
+            <option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option>
+            <option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option>
+            <option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option>
+          </select>
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="guests">Guests</label>
+          <div class="stepper">
+            <button type="button" data-step="-1" aria-label="Fewer guests">&minus;</button>
+            <input id="guests" name="guests" type="number" min="1" max="12" value="2" required>
+            <button type="button" data-step="1" aria-label="More guests">+</button>
+          </div>
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="notes">Anything we should know? <span class="optional">(optional)</span></label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Birthday, high chair, window seat&hellip;"></textarea>
+        </div>
+        <button type="submit" class="btn btn--accent btn--block">Request booking</button>
+        <p class="form__success" id="formSuccess" role="status" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div>
+        <a href="#top" class="logo logo--light">Brewline<span>.</span></a>
+        <p>Coffee &amp; kitchen in Osu, Accra.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h4>Explore</h4>
+        <a href="#menu">Menu</a>
+        <a href="#story">Our story</a>
+        <a href="#visit">Hours &amp; location</a>
+        <a href="#book">Book a table</a>
+      </nav>
+      <nav aria-label="Social">
+        <h4>Follow</h4>
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://x.com" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+    </div>
+    <p class="footer__word" aria-hidden="true">Brewline</p>
+    <div class="footer__bottom">
+      <span>&copy; <span id="year">2026</span> Brewline. A fictional caf&eacute; &mdash; portfolio project.</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
