@@ -57,6 +57,9 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; text-trans
 .nav.is-scrolled { border-color: var(--line); }
 .nav__inner { max-width: var(--wrap); margin: 0 auto; padding: 1rem var(--pad); display: flex; align-items: center; justify-content: space-between; }
 .logo { font-family: var(--display); font-size: 1.7rem; text-transform: uppercase; text-decoration: none; letter-spacing: .01em; }
+.logo { display: inline-flex; align-items: center; gap: .6rem; }
+.logo img { height: 34px; width: auto; }
+.logo--light img { height: 46px; }
 .logo span { color: var(--accent); }
 .logo--light { color: var(--paper); }
 .nav__links { display: flex; align-items: center; gap: 2rem; }
